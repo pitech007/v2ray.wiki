@@ -9,9 +9,7 @@
 不过我想，像我这种小小白萌新，更需要的是一个好用的一键安装脚本……<br />
 所以，此脚本是为了方便像我这种小小白萌新更加容易去使用 V2Ray，配置 V2Ray。希望对你有帮助 ^_^</p>
 
-<blockquote>
-<p>如果你是毫无经验的小白，搭建 V2Ray 请看此教程：<a href="https://github.com/233boy/v2ray/wiki/V2Ray%E6%90%AD%E5%BB%BA%E8%AF%A6%E7%BB%86%E5%9B%BE%E6%96%87%E6%95%99%E7%A8%8B" rel="nofollow" target="_blank">V2Ray搭建详细图文教程</a></p>
-</blockquote>
+
 
 <h2 id="更新日志">更新日志</h2>
 
