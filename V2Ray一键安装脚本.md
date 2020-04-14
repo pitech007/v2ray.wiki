@@ -27,7 +27,8 @@ v3 版本，更加好用了。新年快乐！<br />
 
 <h2 id="这是一个提示">这是一个提示</h2>
 
-<p>真是无聊，折腾啥啊。如果你担心 IP 被墙，建议买个 <a href="https://justmysocks.xyz/buy-justmysocks/" class="links" target="_blank">搬瓦工 Just My Socks </a>先凑合用着就可以了，<b>被墙自动换 IP，无须担心 IP 被墙！</b>Just My Socks 是搬瓦工出品的代理服务，质量可靠，优质 CN2 GIA 线路，并且支持退款，放心无忧。</p>
+<p>真是无聊，折腾啥啊。如果你担心 IP 被墙，建议买个 <a href="https://justmysocks.net/members/aff.php?aff=8172
+" class="links" target="_blank">搬瓦工 Just My Socks </a>先凑合用着就可以了，<b>被墙自动换 IP，无须担心 IP 被墙！</b>Just My Socks 是搬瓦工出品的代理服务，质量可靠，优质 CN2 GIA 线路，并且支持退款，放心无忧。</p>
 
 <h2 id="温馨提示">温馨提示</h2>
 
@@ -74,12 +75,10 @@ v3 版本，更加好用了。新年快乐！<br />
 <p>要求：Ubuntu 16+ / Debian 8+ / CentOS 7+ 系统<br />
 推荐使用 Debian 9 系统，脚本会自动启用 BBR 优化。<br />
 备注：不推荐使用 Debian 8 系统，因为 Caddy 申请证书可能会出现一些莫名其妙的问题<br />
-<strong>我们推荐使用 <a href="https://on.affpass.com/go/bwg" rel="nofollow" target="_blank">搬瓦工VPS</a>，稳定，快速，针对中国线路专门优化，无须担心跑路，服务好，并且支持退款。<br />
-在这里可以找到 <a href="https://233vps.com/post/bandwagonhost-plans/" target="_blank">
-     搬瓦工 VPS 套餐大全  
+<strong>我们推荐使用 <a href="https://bwh88.net/aff.php?aff=18747" rel="nofollow" target="_blank">搬瓦工VPS</a>，稳定，快速，针对中国线路专门优化，无须担心跑路，服务好，并且支持退款。<br />
+
 </a>
- ，优惠码在这里： <a href="https://233vps.com/post/bandwagonhost-coupon-code/" target="_blank">
-     搬瓦工 VPS 优惠码  
+
 </a>
 </strong><br />
 使用 root 用户输入下面命令安装或卸载</p>
