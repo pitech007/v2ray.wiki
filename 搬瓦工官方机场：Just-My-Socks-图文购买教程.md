@@ -17,4 +17,4 @@ Just My Socks 官网备用：[https://justmysocks2.net](https://justmysocks2.net
 ![更改为中文](https://i.imgur.com/dhtQKdH.png)
 ![查看所有套餐](https://i.imgur.com/y2FKOmr.png)
 ## 以下是JMS各个套餐简单介绍：
-![套餐介绍](https://i.imgur.com/6SYL9tm.jpg)
+![套餐介绍](https://i.imgur.com/bCtPxYm.png)
