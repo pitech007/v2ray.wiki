@@ -53,3 +53,6 @@ Just My Socks Tokyo：100G流量/月/3台设备在线
 
 这里就可以看到shadowsocks详情了，包括shadowsocks加密方式，shadowsocks端口，shadowsocks密码和shadowsocks IP（有5个节点，域名形式发放）：
 ![节点信息](https://i.imgur.com/U3mzrLi.png)
+
+往下滑可以看到二维码和链接，方便快速导入服务器信息：
+![二维码](https://i.imgur.com/iqQcaQk.png)
