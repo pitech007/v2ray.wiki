@@ -51,6 +51,5 @@ Just My Socks Tokyo：100G流量/月/3台设备在线
 购买完成后，点击『服务』-『我的服务』即可查看套餐信息和节点信息：
 ![查看套餐](https://i.imgur.com/enK0p8i.png)
 
-选择套餐查看S*S的端口，密码和IP等详细信息:
-
-![查看套餐信息](https://i.imgur.com/AR4zCLz.png)
+这里就可以看到shadowsocks详情了，包括shadowsocks加密方式，shadowsocks端口，shadowsocks密码和shadowsocks IP（有5个节点，域名形式发放）：
+![节点信息](https://i.imgur.com/U3mzrLi.png)
