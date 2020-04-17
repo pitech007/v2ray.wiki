@@ -21,12 +21,12 @@ Just My Socks 官网备用：[https://justmysocks2.net](https://justmysocks2.net
 ![查看所有套餐](https://i.imgur.com/y2FKOmr.png)
 ## 以下是JMS各个套餐简单介绍（选择自己需要的套餐，点Order Now即可下单）：
 ![套餐介绍](https://i.imgur.com/bCtPxYm.png)
-**Just My Socks 100：**100G流量/月/5台设备在线
+Just My Socks 100：100G流量/月/5台设备在线
 
-**Just My Socks 500：**500G流量/月/无限制设备在线
+Just My Socks 500：500G流量/月/无限制设备在线
 
-**Just My Socks 1000：**1TB流量/月/无限制设备在线
+Just My Socks 1000：1000G流量/月/无限制设备在线
 
-**Just My Socks Tokyo：**100G流量/月/3台设备在线
+Just My Socks Tokyo：100G流量/月/3台设备在线
 
 东京优质线路，顶级线路，壕专属！
