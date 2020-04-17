@@ -56,3 +56,13 @@ Just My Socks Tokyo：100G流量/月/3台设备在线
 
 往下滑可以看到二维码和链接，方便快速导入服务器信息：
 ![二维码](https://i.imgur.com/iqQcaQk.png)
+
+# 各平台客户端如何连接JMS？
+
+首先，点左上『技术支援』-『知识库』，找到Software download link这个链接点进去：
+
+![客户端下载](https://i.imgur.com/JhGhFPA.png)
+
+如下图，可以看到每个平台客户端的下载地址，选择你的对就平台去下载安装客户端：
+
+![下载客户端](https://i.imgur.com/Im7iyJT.png)
