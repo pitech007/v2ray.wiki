@@ -73,8 +73,17 @@ Just My Socks Tokyo：100G流量/月/3台设备在线
 ![Win'do'ws](https://i.imgur.com/BPQYhPG.png)
 
 ## 安卓客户端使用方法：
+详细可参考此网页：[安卓SS客户端使用图文教程](http://16bing.com/2017/02/19/android-shadowsocks/)
+
+
 在客户端下载页面下载安卓平台客户端后，复制到手机上安装并打开！
 ![安卓](https://i.imgur.com/Nz0w9hy.png)
 
 导入后，点一下导入的节点选中，点右下的小飞机图标，变成绿色就是开启了，可以正常上网了！
 ![连接](https://i.imgur.com/u7sX6MC.png)
+
+## 苹果手机客户端使用方法：
+首先苹果应用商店使用除国区外的账号登录，搜索Potatso Lite，免费的，安装！
+![IOS](https://i.imgur.com/rX4Sv1z.png)
+最后，导入后点击连接即可上网了。
+![连接](https://i.imgur.com/ub2nOlA.png)
