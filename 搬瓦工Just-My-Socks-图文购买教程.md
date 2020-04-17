@@ -50,3 +50,7 @@ Just My Socks Tokyo：100G流量/月/3台设备在线
 如何查看套餐详细信息以及配置各平台客户端使用方法：
 购买完成后，点击『服务』-『我的服务』即可查看套餐信息和节点信息：
 ![查看套餐](https://i.imgur.com/enK0p8i.png)
+
+选择套餐查看S*S的端口，密码和IP等详细信息:
+
+![查看套餐信息](https://i.imgur.com/AR4zCLz.png)
