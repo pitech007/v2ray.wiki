@@ -13,6 +13,6 @@ Just My Socks 官网：[https://justmysocks.net](https://justmysocks.net/members
 
 Just My Socks 官网备用：[https://justmysocks2.net](https://justmysocks2.net/members/aff.php?aff=8172)
 
-进入官网后，右上角选择语言为中文，再
+进入官网后，右上角选择语言为中文，再次点击左上的Store，选择Broswe All查看套餐列表：
 ![更改为中文](https://i.imgur.com/dhtQKdH.png)
-![查看所有套餐](blob:https://imgur.com/f4b00700-a1bf-44bc-8863-1a9475fd09ae)
+![查看所有套餐](https://i.imgur.com/y2FKOmr.png)
