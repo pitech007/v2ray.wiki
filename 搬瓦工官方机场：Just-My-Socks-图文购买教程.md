@@ -12,3 +12,6 @@ JMS是搬瓦工自家的机场，没错，就是那个卖VPS很火的搬瓦工�
 Just My Socks 官网：[https://justmysocks.net](https://justmysocks.net/members/aff.php?aff=8172)(已被墙)
 
 Just My Socks 官网备用：[https://justmysocks2.net](https://justmysocks2.net/members/aff.php?aff=8172)
+
+进入官网后，右上角选择语言为中文，再
+![https://i.imgur.com/dhtQKdH.png](更改语言)
