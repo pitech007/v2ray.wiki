@@ -1,11 +1,13 @@
 # Just My Socks 是什么
 JMS是搬瓦工自家的机场，没错，就是那个卖VPS很火的搬瓦工！
 
+Just My Socks目前提供5条线路（5个IP），包括搬瓦工CN2 GIA线路，并且保证IP可用，当IP被墙后，Just My Socks会后台自动换成可用IP，你只管使用节点，而无需担心被墙问题。
+
 如果不想自建，那么刚买机场是你很好的选择，省时省力，免去各种自建繁琐的步骤，对于小白和新手非常友好！
 ![JMS官网套餐列表](https://i.imgur.com/6SYL9tm.jpg)
 
-# 如何刚买Just My Socks
-1.首先选择套餐
+# 如何购买Just My Socks
+首先选择套餐
 
 打开JMS官网：
 
