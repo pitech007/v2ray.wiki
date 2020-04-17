@@ -46,3 +46,7 @@ Just My Socks Tokyo：100G流量/月/3台设备在线
 ![注册账号](https://i.imgur.com/yUbIdjP.png)
 
 最后，跳转到支付宝扫码支页面，恭喜你，完成了JMS购买！
+
+如何查看套餐详细信息以及配置各平台客户端使用方法：
+购买完成后，点击『服务』-『我的服务』即可查看套餐信息和节点信息：
+![查看套餐](https://i.imgur.com/C0U3dNh.png)
