@@ -14,4 +14,5 @@ Just My Socks 官网：[https://justmysocks.net](https://justmysocks.net/members
 Just My Socks 官网备用：[https://justmysocks2.net](https://justmysocks2.net/members/aff.php?aff=8172)
 
 进入官网后，右上角选择语言为中文，再
-![更改语言为中文](https://github.com/pitech007/v2ray/wiki/%E6%90%AC%E7%93%A6%E5%B7%A5%E5%AE%98%E6%96%B9%E6%9C%BA%E5%9C%BA%EF%BC%9AJust-My-Socks-%E5%9B%BE%E6%96%87%E8%B4%AD%E4%B9%B0%E6%95%99%E7%A8%8B)
+![更改为中文](https://i.imgur.com/dhtQKdH.png)
+![查看所有套餐](blob:https://imgur.com/f4b00700-a1bf-44bc-8863-1a9475fd09ae)
