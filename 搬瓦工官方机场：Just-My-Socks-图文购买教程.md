@@ -6,6 +6,9 @@ JMS是搬瓦工自家的机场，没错，就是那个卖VPS很火的搬瓦工�
 
 # 如何刚买Just My Socks
 1.首先选择套餐
+
 打开JMS官网：
+
 Just My Socks 官网：[https://justmysocks.net](https://justmysocks.net/members/aff.php?aff=8172)(已被墙)
-Just My Socks 官网备用：https://justmysocks2.net
+
+Just My Socks 官网备用：[https://justmysocks2.net](https://justmysocks2.net/members/aff.php?aff=8172)
