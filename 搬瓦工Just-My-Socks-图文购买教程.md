@@ -66,3 +66,6 @@ Just My Socks Tokyo：100G流量/月/3台设备在线
 如下图，可以看到每个平台客户端的下载地址，选择你的对就平台去下载安装客户端：
 
 ![下载客户端](https://i.imgur.com/Im7iyJT.png)
+
+## Windows客户端使用方法：
+![Win'do'ws](https://i.imgur.com/BPQYhPG.png)
