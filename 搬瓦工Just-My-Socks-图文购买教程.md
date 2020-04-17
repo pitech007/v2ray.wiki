@@ -33,3 +33,7 @@ Just My Socks Tokyo：100G流量/月/3台设备在线
 
 选择自己需要的套餐，点击Order Now进入下单：
 ![账单周期](https://i.imgur.com/j3WKGTx.png)
+
+点击Conutinue继续，输入优惠码JMS9272283可以优惠5.2%，之后点击Checkout继续：
+
+![优惠码](https://i.imgur.com/MNO8lVG.png)
