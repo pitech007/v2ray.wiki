@@ -87,3 +87,8 @@ Just My Socks Tokyo：100G流量/月/3台设备在线
 ![IOS](https://i.imgur.com/rX4Sv1z.png)
 最后，导入后点击连接即可上网了。
 ![连接](https://i.imgur.com/ub2nOlA.png)
+
+## 苹果电脑Mac OS客户端使用方法：
+在上面的软件下载那，下载苹果版客户端，解压后打开，会提示输入开机密码，打开浏览器显示节点配置的二维码，按下图导入使用：
+
+![MAC](https://i.imgur.com/sKulthH.png)
