@@ -44,6 +44,9 @@ trojan苹果Mac客户端：[官网下载](https://github.com/trojan-gfw/trojan/r
 trojan安卓客户端：[官网下载](https://github.com/trojan-gfw/igniter/releases)
 
 trojan iOS客户端：iPhone/iPad打开App Store，登录非国区账号，搜索Shadowrocket、Pharos Pro。
+<blockquote>
+<p>IOS客户端Shadowrocket、Pharos Pro都是付费的，可找共享账号，或者申请（也可淘宝刚买）美区账号，并充值美元，可淘宝搜索itunes礼品卡，找到美区的充值进行购买！</p>
+</blockquote>
 
 <h2><span id="i-4"><strong>常见问题总结</strong></span></h2>
 <p>1、Trojan客户端打开无法运行，提示缺少找不到vcruntime140.dll或找不到msvcp140.dll。</p>
