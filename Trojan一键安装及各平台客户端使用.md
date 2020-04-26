@@ -25,5 +25,26 @@ centos 系统安装 Curl 方法: <code>yum update -y &amp;&amp; yum install curl
 <pre><code class="hljs nginx"><span class="hljs-attribute">cd</span> /usr/src &amp;&amp; wget -N --<span class="hljs-literal">no</span>-check-certificate <span class="hljs-string">"https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh"</span> &amp;&amp; chmod +x tcp.sh &amp;&amp; ./tcp.sh</code></pre>
 
 
+<h2><span id="i-4"><strong>常见问题总结</strong></span></h2>
+<p>1、Trojan客户端打开无法运行，提示缺少找不到vcruntime140.dll或找不到msvcp140.dll。</p>
+<blockquote><p>原因缺少运行库，<a href="https://www.microsoft.com/en-us/download/details.aspx?id=48145" target="_blank" rel="noopener noreferrer"><span style="color: #0000ff;">点击下载链接</span></a>中的两个软件，一个是32位一个是64位，<span style="color: #ff0000;">请全部安装</span>即可。</p></blockquote>
+<p>2、如果遇到vcruntime140_1的错误，下载下面的文件放到C:\windows\system32目录下即可</p>
+<p><a href="https://github.com/atrandys/trojan/raw/master/vcruntime140_1.dll" target="_blank" rel="noopener noreferrer">点击下载140_1.dll</a></p>
+
+<p>3、trojan服务端怎么修改密码</p>
+<p>trojan服务端配置文件路径如下，如需修改内容，修改以下文件即可。</p>
+<pre><code class="hljs">/usr/src/trojan/server.conf</code></pre>
+<p>修改完成后，重启trojan服务端即可，同时客户端的密码也要同步修改哦。</p>
+<pre><code class="hljs nginx"><span class="hljs-attribute">systemctl</span> restart trojan</code></pre>
+<p>4、关于申请证书没有成果的处理</p>
+<p><strong>可能的原因1：</strong></p>
+<p>一些原因导致使用nginx申请证书时出错，要么防火墙端口没开放，要么nginx未正常。建议用最纯净的系统安装。</p>
+<p><strong>可能的原因2:</strong></p>
+<p>出现这个问题最可能的原因之一是你的同一个域名多次申请证书，导致let’s encrypt官方的限制，同一域名每周最多5次申请。</p>
+<p><a href="https://www.atrandys.com/wp-content/uploads/2019/10/clipboard.png" data-fluidbox="true" data-fluidbox-loader="true" class="fluidbox fluidbox__instance-6 fluidbox--initialized fluidbox--closed fluidbox--ready"><div class="fluidbox__wrap" style="z-index: 1;"><img class="aligncenter wp-image-2026 size-full j-lazy fluidbox__thumb" src="https://www.atrandys.com/wp-content/uploads/2019/10/clipboard.png" data-original="https://www.atrandys.com/wp-content/uploads/2019/10/clipboard.png" alt="最简单的Trojan一键脚本，效率高/速度快/延迟低，支持tls1.3，系统支持centos7+/debian9+/ubuntu16+" width="941" height="108" style="opacity: 1; display: block;"><div class="fluidbox__ghost" style="width: 818px; height: 94px; top: 0px; left: 0px;"></div><div class="fluidbox__loader" style="z-index: 2;"></div></div></a></p>
+<p>如果你的同一个域名申请了很多此证书，这个处理方法可能有用：更换二级域名，例如原来使用的域名是www.abc.com或abc.com或xyz.abc.com，那么现在你添加一个二级域名解析例如xxx.abc.com，安装时使用这个域名即可。</p>
+
+
+
 
 转载自：atrandys.com，感谢大佬的一键脚本！
