@@ -36,6 +36,14 @@ centos 系统安装 Curl 方法: <code>yum update -y &amp;&amp; yum install curl
 <p>另外建议安装bbr，来源于网络分享，以下脚本安装，建议用原版bbr加速，不赘述了</p>
 <pre><code class="hljs nginx"><span class="hljs-attribute">cd</span> /usr/src &amp;&amp; wget -N --<span class="hljs-literal">no</span>-check-certificate <span class="hljs-string">"https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh"</span> &amp;&amp; chmod +x tcp.sh &amp;&amp; ./tcp.sh</code></pre>
 
+## Trojan各平台客户端下载地址：
+trojan Windows客户端：[官网下载](https://github.com/trojan-gfw/trojan/releases)
+
+trojan安卓客户端：[官网下载](https://github.com/trojan-gfw/igniter/releases)
+
+trojan苹果Mac客户端：[官网下载](https://github.com/trojan-gfw/trojan/releases)
+
+trojan iOS客户端：iPhone/iPad打开App Store，搜索Shadowrocket、Pharos Pro。
 
 <h2><span id="i-4"><strong>常见问题总结</strong></span></h2>
 <p>1、Trojan客户端打开无法运行，提示缺少找不到vcruntime140.dll或找不到msvcp140.dll。</p>
