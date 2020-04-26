@@ -9,6 +9,15 @@
 <p><span style="color: #ff0000;">6、trojan不能用CDN，不要开启CDN</span></p>
 <p><span style="color: #ff0000;">7、如果你在用谷歌云、阿里云等产品的时候，需要在控制台开放80、443端口。</span></p></blockquote>
 
+
+## 安装Trojan前需要用到的东西：
+一台国外的VPS服务器，这里推荐两个商家的VPS，两家口碑及速度都不错。
+1. 搬瓦工VPS：[点击我进入官网](https://bwh88.net/aff.php?aff=18747)
+2. Vultr的VPS：[点击我进入Vultr官网](https://www.vultr.com/?ref=7145378)
+
+一个域名，用来解析到VPS对应的IP中，像狗爹，namesilo都可以，这里推荐namesilo:
+namesilo域名官网：[点我进入官网](https://www.namesilo.com/?rid=19d4e88ms)
+
 <h2><span id="i-2">一、使用一键脚本安装</span></h2>
 <p>复制以下命令在VPS中执行，选择安装trojan，然后输入解析到VPS的域名并回车（不要带http://，只输入域名，例如atrandys.com或者xxx.atrandys.com），开始安装，然后等待安装完成即可。</p>
 <p><span style="color: #ff0000;">注意：如果提示SELinux状态问题，请按要求<strong>输入Y重启VPS</strong>，然后再执行本脚本，<strong>否则可能https证书申请出错</strong></span></p>
