@@ -20,7 +20,9 @@
 
 ### 一个域名，用来解析到VPS对应的IP中，像狗爹，namesilo都可以，这里推荐namesilo:
 
-1. namesilo域名官网：[点我进入官网](https://www.namesilo.com/?rid=19d4e88ms)
+1. namesilo域名官网：[点我进入官网](https://www.namesilo.com/?rid=19d4e88ms) [namesilo购买及解析图文教程](购买及解析图文教程)
+
+2.GoDaddy域名官网：[点我进入官网](https://www.godaddy.com)
 
 
 ### 相关连接工具：
