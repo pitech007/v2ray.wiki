@@ -13,6 +13,14 @@
 <p>复制以下命令在VPS中执行，选择安装trojan，然后输入解析到VPS的域名并回车（不要带http://，只输入域名，例如atrandys.com或者xxx.atrandys.com），开始安装，然后等待安装完成即可。</p>
 <p><span style="color: #ff0000;">注意：如果提示SELinux状态问题，请按要求<strong>输入Y重启VPS</strong>，然后再执行本脚本，<strong>否则可能https证书申请出错</strong></span></p>
 <pre><code class="hljs ruby">curl -O <span class="hljs-symbol"><span class="hljs-symbol">https:</span></span>/<span class="hljs-regexp"><span class="hljs-regexp">/raw.githubusercontent.com/atrandys</span></span><span class="hljs-regexp"><span class="hljs-regexp">/trojan/master</span></span><span class="hljs-regexp"><span class="hljs-regexp">/trojan_mult.sh &amp;&amp; chmod +x trojan_mult.sh &amp;&amp; ./trojan</span></span>_mult.sh</code></pre>
+
+<blockquote>
+<p>如果提示 curl: command not found ，那是因为你的 VPS 没装 Curl<br />
+ubuntu/debian 系统安装 Curl 方法: <code>apt-get update -y &amp;&amp; apt-get install curl -y</code><br />
+centos 系统安装 Curl 方法: <code>yum update -y &amp;&amp; yum install curl -y</code><br />
+安装好 curl 之后就能安装脚本了</p>
+</blockquote>
+
 <p>另外建议安装bbr，来源于网络分享，以下脚本安装，建议用原版bbr加速，不赘述了</p>
 <pre><code class="hljs nginx"><span class="hljs-attribute">cd</span> /usr/src &amp;&amp; wget -N --<span class="hljs-literal">no</span>-check-certificate <span class="hljs-string">"https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh"</span> &amp;&amp; chmod +x tcp.sh &amp;&amp; ./tcp.sh</code></pre>
 
