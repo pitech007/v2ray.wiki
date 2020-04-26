@@ -15,8 +15,11 @@
 1. 搬瓦工VPS：[点击我进入官网](https://bwh88.net/aff.php?aff=18747)
 2. Vultr的VPS：[点击我进入Vultr官网](https://www.vultr.com/?ref=7145378)
 
+如果觉得搭建麻烦，推荐搬瓦工的官方JMS机场：[点我直达JMS机场](https://github.com/pitech007/v2ray/wiki/%E6%90%AC%E7%93%A6%E5%B7%A5Just-My-Socks-%E5%9B%BE%E6%96%87%E8%B4%AD%E4%B9%B0%E6%95%99%E7%A8%8B)
+
 一个域名，用来解析到VPS对应的IP中，像狗爹，namesilo都可以，这里推荐namesilo:
-namesilo域名官网：[点我进入官网](https://www.namesilo.com/?rid=19d4e88ms)
+
+1. namesilo域名官网：[点我进入官网](https://www.namesilo.com/?rid=19d4e88ms)
 
 <h2><span id="i-2">一、使用一键脚本安装</span></h2>
 <p>复制以下命令在VPS中执行，选择安装trojan，然后输入解析到VPS的域名并回车（不要带http://，只输入域名，例如atrandys.com或者xxx.atrandys.com），开始安装，然后等待安装完成即可。</p>
