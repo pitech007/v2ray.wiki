@@ -27,7 +27,7 @@
 
 1. namesilo域名官网：[点我进入官网](https://www.namesilo.com/?rid=19d4e88ms) [namesilo购买及解析图文教程](购买及解析图文教程)
 
-2.GoDaddy域名官网：[点我进入官网](https://www.godaddy.com)
+2.GoDaddy域名官网：[点我进入官网](https://sg.godaddy.com/zh)
 
 
 ### 相关连接工具：
