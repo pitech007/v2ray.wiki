@@ -14,3 +14,7 @@
 <pre><code class="hljs ruby">curl -O <span class="hljs-symbol"><span class="hljs-symbol">https:</span></span>/<span class="hljs-regexp"><span class="hljs-regexp">/raw.githubusercontent.com/atrandys</span></span><span class="hljs-regexp"><span class="hljs-regexp">/trojan/master</span></span><span class="hljs-regexp"><span class="hljs-regexp">/trojan_mult.sh &amp;&amp; chmod +x trojan_mult.sh &amp;&amp; ./trojan</span></span>_mult.sh</code></pre>
 <p>另外建议安装bbr，来源于网络分享，以下脚本安装，建议用原版bbr加速，不赘述了</p>
 <pre><code class="hljs nginx"><span class="hljs-attribute">cd</span> /usr/src &amp;&amp; wget -N --<span class="hljs-literal">no</span>-check-certificate <span class="hljs-string">"https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh"</span> &amp;&amp; chmod +x tcp.sh &amp;&amp; ./tcp.sh</code></pre>
+
+
+
+转载自：atrandys.com，感谢大佬的一键脚本！
