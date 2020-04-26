@@ -39,11 +39,11 @@ centos 系统安装 Curl 方法: <code>yum update -y &amp;&amp; yum install curl
 ## Trojan各平台客户端下载地址：
 trojan Windows客户端：[官网下载](https://github.com/trojan-gfw/trojan/releases)
 
-trojan安卓客户端：[官网下载](https://github.com/trojan-gfw/igniter/releases)
-
 trojan苹果Mac客户端：[官网下载](https://github.com/trojan-gfw/trojan/releases)
 
-trojan iOS客户端：iPhone/iPad打开App Store，搜索Shadowrocket、Pharos Pro。
+trojan安卓客户端：[官网下载](https://github.com/trojan-gfw/igniter/releases)
+
+trojan iOS客户端：iPhone/iPad打开App Store，登录非国区账号，搜索Shadowrocket、Pharos Pro。
 
 <h2><span id="i-4"><strong>常见问题总结</strong></span></h2>
 <p>1、Trojan客户端打开无法运行，提示缺少找不到vcruntime140.dll或找不到msvcp140.dll。</p>
