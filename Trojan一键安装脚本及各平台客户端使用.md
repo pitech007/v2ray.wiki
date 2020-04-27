@@ -34,9 +34,9 @@
 
 ### 相关连接工具：
 
-putty，连接VPS的工具：[putty下载点我](https://putty.en.softonic.com/windows)
+putty，连接VPS的工具：[putty下载点我](https://pc.qq.com/detail/14/detail_3354.html)
 
-winscp，管理VPS文件的工具：[winscp点我下载](https://winscp.net/eng/download.php)
+winscp，管理VPS文件的工具：[winscp点我下载](https://pc.qq.com/detail/11/detail_2331.html)
 
 
 
