@@ -56,6 +56,8 @@ centos 系统安装 Curl 方法: <code>yum update -y &amp;&amp; yum install curl
 ## 四、Trojan各平台客户端下载地址：
 trojan Windows客户端：[官网下载](https://github.com/trojan-gfw/trojan/releases)
 
+windows上配合V2RayN客户端：[V2Rayn下载](https://github.com/2dust/v2rayN/releases)
+
 trojan苹果Mac客户端：[官网下载](https://github.com/trojan-gfw/trojan/releases)
 
 trojan安卓客户端：[官网下载](https://github.com/trojan-gfw/igniter/releases)
