@@ -85,7 +85,7 @@ trojan iOS客户端：iPhone/iPad打开App Store，登录非国区账号，搜�
 <p>一些原因导致使用nginx申请证书时出错，要么防火墙端口没开放，要么nginx未正常。建议用最纯净的系统安装。</p>
 <p><strong>可能的原因2:</strong></p>
 <p>出现这个问题最可能的原因之一是你的同一个域名多次申请证书，导致let’s encrypt官方的限制，同一域名每周最多5次申请。</p>
-<p><a href="https://www.atrandys.com/wp-content/uploads/2019/10/clipboard.png" data-fluidbox="true" data-fluidbox-loader="true" class="fluidbox fluidbox__instance-6 fluidbox--initialized fluidbox--closed fluidbox--ready"><div class="fluidbox__wrap" style="z-index: 1;"><img class="aligncenter wp-image-2026 size-full j-lazy fluidbox__thumb" src="https://www.atrandys.com/wp-content/uploads/2019/10/clipboard.png" data-original="https://www.atrandys.com/wp-content/uploads/2019/10/clipboard.png" alt="最简单的Trojan一键脚本，效率高/速度快/延迟低，支持tls1.3，系统支持centos7+/debian9+/ubuntu16+" width="941" height="108" style="opacity: 1; display: block;"><div class="fluidbox__ghost" style="width: 818px; height: 94px; top: 0px; left: 0px;"></div><div class="fluidbox__loader" style="z-index: 2;"></div></div></a></p>
+<p></p>
 <p>如果你的同一个域名申请了很多此证书，这个处理方法可能有用：更换二级域名，例如原来使用的域名是www.abc.com或abc.com或xyz.abc.com，那么现在你添加一个二级域名解析例如xxx.abc.com，安装时使用这个域名即可。</p>
 
 
