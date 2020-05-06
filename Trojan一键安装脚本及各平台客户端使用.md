@@ -62,6 +62,8 @@ windows上配合V2RayN客户端：[V2Rayn下载](https://github.com/2dust/v2rayN
 
 trojan苹果Mac客户端：[官网下载](https://github.com/trojan-gfw/trojan/releases)
 
+V2RayU for mac:[官网下载](https://github.com/yanue/V2rayU/releases)
+
 trojan安卓客户端：[官网下载](https://github.com/trojan-gfw/igniter/releases)
 
 trojan iOS客户端：iPhone/iPad打开App Store，登录非国区账号，搜索Shadowrocket、Pharos Pro。
