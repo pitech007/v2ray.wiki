@@ -62,7 +62,7 @@ windows上配合V2RayN客户端：[V2Rayn下载](https://github.com/2dust/v2rayN
 
 trojan苹果Mac客户端：[官网下载](https://github.com/trojan-gfw/trojan/releases)
 
-V2RayU for mac:[官网下载](https://github.com/yanue/V2rayU/releases)
+PAC文件地址:https://raw.githubusercontent.com/petronny/gfwlist2pac/master/gfwlist.pac
 
 trojan安卓客户端：[官网下载](https://github.com/trojan-gfw/igniter/releases)
 
