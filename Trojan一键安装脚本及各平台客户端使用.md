@@ -22,7 +22,8 @@ Trojan是目前新兴的上网工具，类似于V2Ray的WS+TLS模式，相对来
 ### 一台国外的VPS服务器，这里推荐两个商家的VPS，两家口碑及速度都不错。
 
 1. 搬瓦工VPS：[点击我进入官网](https://bwh88.net/aff.php?aff=18747)
-   注：给壕推荐搬瓦工CN2 GIA-E(超级棒的线路，适合壕小伙伴)：https://bit.ly/2Cmzuhi
+
+注：给壕推荐搬瓦工CN2 GIA-E：https://bit.ly/2Cmzuhi (超级棒的线路，适合壕小伙伴，其他小伙伴用普通49.9套餐的话也足够满足了)
 2. Vultr的VPS：[点击我进入Vultr官网](https://www.vultr.com/?ref=7145378)
 
 如果觉得搭建麻烦，推荐搬瓦工的官方JMS机场：[点我直达JMS机场](https://github.com/pitech007/v2ray/wiki/%E6%90%AC%E7%93%A6%E5%B7%A5Just-My-Socks-%E5%9B%BE%E6%96%87%E8%B4%AD%E4%B9%B0%E6%95%99%E7%A8%8B)
