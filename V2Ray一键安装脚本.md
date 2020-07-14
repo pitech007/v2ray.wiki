@@ -81,6 +81,10 @@ v3 版本，更加好用了。新年快乐！<br />
 <strong>我们推荐使用 <a href="https://bwh88.net/aff.php?aff=18747" rel="nofollow" target="_blank">搬瓦工VPS</a>，稳定，快速，针对中国线路专门优化，无须担心跑路，服务好，并且支持退款。<br />
 </a>
 
+搬瓦工VPS：[点我进入官网]()
+
+
+<strong>搬瓦工VPS官网：点我直达 <a href="https://bwh88.net/aff.php?aff=18747" rel="nofollow" target="_blank">搬瓦工VPS官网直达</a>注：给壕推荐搬瓦工CN2 GIA-E：[点我直达此套餐]<a href="https://bit.ly/2Cmzuhi" rel="nofollow" target="_blank">搬瓦工CN2顶级线路直达套餐</a>(超级棒的线路，适合壕小伙伴，其他用普通49.9套餐也足够满足)<br />
 </a>
 </strong><br />
 使用 root 用户输入下面命令安装或卸载</p>
