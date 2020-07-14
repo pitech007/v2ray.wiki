@@ -23,7 +23,10 @@ Trojan是目前新兴的上网工具，类似于V2Ray的WS+TLS模式，相对来
 
 1. 搬瓦工VPS：[点击我进入官网](https://bwh88.net/aff.php?aff=18747)
 
-注：给壕推荐搬瓦工CN2 GIA-E：https://bit.ly/2Cmzuhi (超级棒的线路，适合壕小伙伴，其他小伙伴用普通49.9套餐的话也足够满足了)
+<blockquote>
+<p>注：给壕推荐搬瓦工CN2 GIA-E：https://bit.ly/2Cmzuhi (超级棒的线路，适合壕小伙伴，其他小伙伴用普通49.9套餐的话也足够满足了)
+</p>
+</blockquote>
 
 2. Vultr的VPS：[点击我进入Vultr官网](https://www.vultr.com/?ref=7145378)
 
