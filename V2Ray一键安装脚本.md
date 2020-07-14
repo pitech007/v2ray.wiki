@@ -79,8 +79,8 @@ v3 版本，更加好用了。新年快乐！<br />
 推荐使用 Debian 9 系统，脚本会自动启用 BBR 优化。<br />
 备注：不推荐使用 Debian 8 系统，因为 Caddy 申请证书可能会出现一些莫名其妙的问题<br />
 <strong>我们推荐使用 <a href="https://bwh88.net/aff.php?aff=18747" rel="nofollow" target="_blank">搬瓦工VPS</a>，稳定，快速，针对中国线路专门优化，无须担心跑路，服务好，并且支持退款。<br />
-搬瓦工VPS：点击我进入官网
-注：给壕推荐搬瓦工CN2 GIA-E：https://bit.ly/2Cmzuhi (超级棒的线路，适合壕小伙伴，其他用普通49.9套餐也足够满足)
+搬瓦工VPS：[点我进入官网](https://bwh88.net/aff.php?aff=18747)
+注：给壕推荐搬瓦工CN2 GIA-E：[点我直达此套餐](https://bit.ly/2Cmzuhi) (超级棒的线路，适合壕小伙伴，其他用普通49.9套餐也足够满足)
 
 </a>
 
