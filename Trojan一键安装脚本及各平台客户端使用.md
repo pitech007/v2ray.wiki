@@ -70,6 +70,7 @@ trojan苹果Mac客户端：[官网下载](https://github.com/trojan-gfw/trojan/r
 PAC文件地址:https://raw.githubusercontent.com/petronny/gfwlist2pac/master/gfwlist.pac
 
 trojan安卓客户端：[官网下载](https://github.com/trojan-gfw/igniter/releases)
+安卓记得找到0.9.3-beta下载，新版客户端参数太多小白不懂配置，下载和我演示中的一样版本就好
 
 trojan iOS客户端：iPhone/iPad打开App Store，登录非国区账号，搜索Shadowrocket、Pharos Pro。
 <blockquote>
