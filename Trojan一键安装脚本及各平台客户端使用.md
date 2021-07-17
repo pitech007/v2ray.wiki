@@ -50,7 +50,7 @@ winscp，管理VPS文件的工具：[winscp点我下载](https://pc.qq.com/detai
 
 注意，因申请证书部分有问题，在按视频步骤进行正式安装前，请先严格执行以下命令，这一步在视频中没有说明，因脚本有变动，所以多加了这一步，按这步安装所有命令后，再使用第三步的一键脚本安装，从第三步开始到最后即和视频中步骤一样！
 
-1，首先第一步要安装curl~<br>
+1，首先第一步要安装curl~复制命令粘贴运行即可<br>
 ubuntu/debian 系统安装 Curl 方法: apt-get update -y && apt-get install curl -y
 
 centos 系统安装 Curl 方法: yum update -y && yum install curl -y
@@ -61,8 +61,9 @@ curl https://get.acme.sh | sh
 3，完成后再运行以下命令：
 alias acme.sh=~/.acme.sh/acme.sh
 
-4，完成后再运行此命令安装Socat，注意，根据你的系统选择对应命令：
+4，完成后再运行此命令安装Socat，注意，根据你的系统选择对应命令：<br>
 Centos系统安装socat运行这行命令：yum install -y socat
+
 Debian/Ubuntu系统安装socat运行这行命令：apt-get install -y socat
 
 5，完成后运行以下命令，注意按提示将myemail@example.com改成你自己的邮箱
