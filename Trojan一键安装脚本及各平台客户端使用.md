@@ -46,7 +46,9 @@ putty，连接VPS的工具：[putty下载点我](https://pc.qq.com/detail/14/det
 
 winscp，管理VPS文件的工具：[winscp点我下载](https://pc.qq.com/detail/11/detail_2331.html)
 
-注意，因申请证书部分有问题，在按视频步骤进行正式安装前，请先严格执行以下命令，再使用第三步的一键脚本安装~从第三步开始到最后即和视频中步骤一样~
+## 注意，注意，注意：
+
+注意，因申请证书部分有问题，在按视频步骤进行正式安装前，请先严格执行以下命令，这一步在视频中没有说明，因脚本有变动，所以多加了这一步，按这步安装所有命令后，再使用第三步的一键脚本安装~从第三步开始到最后即和视频中步骤一样~
 
 1，首先第一步要安装curl~
 ubuntu/debian 系统安装 Curl 方法: apt-get update -y && apt-get install curl -y
