@@ -55,7 +55,7 @@ ubuntu/debian 系统安装 Curl 方法: apt-get update -y && apt-get install cur
 centos 系统安装 Curl 方法: yum update -y && yum install curl -y<br>
 
 2，完成后然后运行这行命令：
-curl https://get.acme.sh | sh
+<pre><code class="hljs ruby">curl https://get.acme.sh | sh</code></pre>
 
 3，完成后再运行以下命令：
 <pre><code class="hljs ruby">alias acme.sh=~/.acme.sh/acme.sh</code></pre>
@@ -65,7 +65,7 @@ Centos系统安装socat运行这行命令：yum install -y socat<br>
 Debian/Ubuntu系统安装socat运行这行命令：apt-get install -y socat<br>
 
 5，完成后运行以下命令，注意按提示将myemail@example.com改成你自己的邮箱<br>
-acme.sh  --register-account  -m myemail@example.com --server zerossl<br>
+<pre><code class="hljs ruby">acme.sh  --register-account  -m myemail@example.com --server zerossl<br></code></pre>
 其中，myemail@example.com改成你的邮箱，如邮箱为12345@qq.com，则完整命令为：<br>
 acme.sh  --register-account  -m 12345@qq.com --server zerossl
 
