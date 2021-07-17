@@ -58,7 +58,7 @@ centos 系统安装 Curl 方法: yum update -y && yum install curl -y<br>
 curl https://get.acme.sh | sh
 
 3，完成后再运行以下命令：
-alias acme.sh=~/.acme.sh/acme.sh
+<pre><code class="hljs ruby">alias acme.sh=~/.acme.sh/acme.sh</code></pre>
 
 4，完成后再运行此命令安装Socat，注意，根据你的系统选择对应命令：<br>
 Centos系统安装socat运行这行命令：yum install -y socat<br>
