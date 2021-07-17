@@ -52,6 +52,7 @@ winscp，管理VPS文件的工具：[winscp点我下载](https://pc.qq.com/detai
 
 1，首先第一步要安装curl~<br>
 ubuntu/debian 系统安装 Curl 方法: apt-get update -y && apt-get install curl -y
+
 centos 系统安装 Curl 方法: yum update -y && yum install curl -y
 
 2，完成后然后运行这行命令：
