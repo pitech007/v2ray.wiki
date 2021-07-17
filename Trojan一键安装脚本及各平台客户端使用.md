@@ -76,7 +76,7 @@ acme.sh  --register-account  -m 12345@qq.com --server zerossl
 **6，最后运行此命令，注意按提示将example.com改成你已解析IP的域名：<br>**
 <pre><code class="hljs ruby">acme.sh  --issue  -d example.com  --standalone</code></pre>
 其中，example.com改成你已解析的域名，如我将IP解析到域名a.test.xyz，则此完整命令为acme.sh  --issue  -d a.test.xyz  --standalone<br>
-会有个15秒倒计时，耐心等待安装完成，安装完成后，就可以按视频中的步骤直接进行第三步的安装一键脚本，保证成功~或者直接进入『三、使用一键脚本安装』中的文字提示安装~
+会有个15秒倒计时，耐心等待安装完成，安装完成后，就可以按视频中的步骤直接进行第三步的安装一键脚本，保证成功！或者直接进入『三、使用一键脚本安装』中的文字提示安装~
 
 
 <h2><span id="i-2">三、使用一键脚本安装</span></h2>
