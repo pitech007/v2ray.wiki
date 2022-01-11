@@ -84,7 +84,8 @@ v3 版本，更加好用了。新年快乐！<br />
 
 <strong>搬瓦工VPS官网1： <a href="https://bwh88.net/aff.php?aff=18747" rel="nofollow" target="_blank">搬瓦工VPS官网1点我直达</a><br />
 <strong>搬瓦工VPS官网2： <a href="https://bandwagonhost.com/aff.php?aff=18747" rel="nofollow" target="_blank">搬瓦工VPS官网2点我直达</a><br />
-<strong>搬瓦工VPS官网3： <a href="https://bwh81.net/aff.php?aff=18747" rel="nofollow" target="_blank">搬瓦工VPS官网3点我直达</a><br />如果三个搬瓦工官网都打不开，把你的代理设置成全局模式再点击尝试</a><br />注：给壕推荐搬瓦工高端线路，适合壕小伙伴，其他用普通49.9套餐也足够满足：<a href="https://bit.ly/2Cmzuhi" rel="nofollow" target="_blank">搬瓦工CN2顶高端线路直达链接</a><br />
+<strong>搬瓦工VPS官网3： <a href="https://bwh81.net/aff.php?aff=18747" rel="nofollow" target="_blank">搬瓦工VPS官网3点我直达</a><br />如果三个搬瓦工官网都打不开，把你的代理设置成全局模式再点击尝试</a><br />注：给壕推荐搬瓦工高端线路，适合壕小伙伴，其他用普通49.9套餐也足够满足：<br /><a href="https://bit.ly/2Cmzuhi" rel="nofollow" target="_blank">搬瓦工CN2高端线路直达链接</a><br />
+<a href="https://https://bwh81.net/aff.php?aff=18747&pid=95" rel="nofollow" target="_blank">搬瓦工香港最高端线路直达链接</a>
 </a>
 </strong><br />
 使用 root 用户输入下面命令安装或卸载</p>
