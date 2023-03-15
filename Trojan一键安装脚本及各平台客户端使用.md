@@ -92,6 +92,8 @@ centos 系统安装 Curl 方法: <code>yum update -y &amp;&amp; yum install curl
 安装好 curl 之后就能安装脚本了</p>
 </blockquote>
 
+<p>如安装完成后，弹出的下载链接无法下载，可以先运行yum install vi -y或apt-get install vi -y安装vi工具或vim工具，再运行vi /usr/src/trojan/server.conf就可以看到trojan的配置信息</p>
+
 <p>另外建议安装bbr，来源于网络分享，以下脚本安装，建议用原版bbr加速，不赘述了</p>
 <pre><code class="hljs nginx"><span class="hljs-attribute">cd</span> /usr/src &amp;&amp; wget -N --<span class="hljs-literal">no</span>-check-certificate <span class="hljs-string">"https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh"</span> &amp;&amp; chmod +x tcp.sh &amp;&amp; ./tcp.sh</code></pre>
 
