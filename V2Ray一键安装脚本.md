@@ -20,24 +20,14 @@
 <h2 id="功能特点">功能特点</h2>
 
 <ol>
-<li>支持 V2Ray 多数传输协议<br /></li>
-<li>支持 WebSocket + TLS / HTTP/2<br /></li>
-<li>支持 动态端口 (WebSocket + TLS，Socks5， HTTP/2 除外)<br /></li>
-<li>支持 屏蔽广告<br /></li>
-<li>支持 配置 Shadowsocks<br /></li>
-<li>支持 下载客户端配置文件 (不用 Xshell 也可以下载)<br /></li>
+<li>支持 V2Ray 多数传输协议、WebSocket + TLS / HTTP/2<br /></li>
+<li>支持 动态端口、屏蔽广告 (WebSocket + TLS，Socks5， HTTP/2 除外)<br /></li>
+<li>支持 配置 Shadowsocks、下载配置文件<br /></li>
 <li>客户端配置文件同时支持 SOCKS 和 HTTP<br /></li>
-<li>支持 生成 V2Ray 配置二维码链接 (仅适用部分客户端)<br /></li>
-<li>支持 生成 V2Ray 配置信息链接<br /></li>
-<li>支持 生成 Shadowsocks 配置二维码链接<br /></li>
-<li>支持修改 V2Ray 传输协议<br /></li>
-<li>支持修改 V2Ray 端口<br /></li>
-<li>支持修改 动态端口<br /></li>
-<li>支持修改 用户ID<br /></li>
+<li>支持 生成 V2Ray 配置二维码链接、配置信息链接、二维码链接 (仅适用部分客户端)<br /></li>
+<li>支持修改 V2Ray 传输协议、传输端口、设置动态端口、设置用户ID、更改ID<br /></li>
 <li>支持修改 TLS 域名<br /></li>
-<li>支持修改 Shadowsocks 端口<br /></li>
-<li>支持修改 Shadowsocks 密码<br /></li>
-<li>支持修改 Shadowsocks 加密协议<br /></li>
+<li>支持修改 Shadowsocks 密码、加密协议、端口<br /></li>
 <li>自动启用 BBR 优化 (如果内核支持)<br /></li>
 <li>集成可选安装 BBR (by teddysun.com)<br /></li>
 <li>集成可选安装 锐速 (by moeclub.org)<br /></li>
@@ -46,7 +36,6 @@
 <br /></li>
 </ol>
 
-<p>哈哈哈..我故意要写够 23 条的。说着当然，脚本肯定都会有如上所说的功能。</p>
 
 <h2 id="安装或卸载">安装或卸载</h2>
 
