@@ -18,11 +18,6 @@
 
 <a href="https://github.com/pitech007/v2ray/wiki/%E6%90%AC%E7%93%A6%E5%B7%A5Just-My-Socks-%E5%9B%BE%E6%96%87%E8%B4%AD%E4%B9%B0%E6%95%99%E7%A8%8B" class="links" target="_blank">Just My Socks图文购买+使用教程</a>
 
-<h2 id="温馨提示">温馨提示</h2>
-
-<p><strong>特么这个脚本没有挖矿，没有挖矿，没有挖矿。</strong> 我很抱歉……认真的开了个玩笑<br />
-脚本是开源的</p>
-
 <h2 id="功能特点">功能特点</h2>
 
 <ol>
