@@ -3,7 +3,7 @@
 
 <h2 id="前言">前言</h2>
 
-<p>V2Ray 官网：<a href="https://www.v2ray.com" rel="nofollow" target="_blank">https://www.v2ray.com</a></p>
+<p>V2Ray 官网：<a href="https://www.v2ray.com" rel="nofollow" target="view_window">https://www.v2ray.com</a></p>
 
 <p>V2Ray 是一个于 Shadowsocks 之后非常好用的代理软件，但是由于 V2Ray 的配置略复杂，GUI 客户端不完善，所以 V2Ray 并没有像 Shadowsocks 在科学上网人群之中那么流行。<br />
 不过我想，像我这种小小白萌新，更需要的是一个好用的一键安装脚本……<br />
