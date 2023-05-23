@@ -56,9 +56,6 @@
 </strong><br />
 使用 root 用户输入下面命令安装或卸载</p>
 
-<pre><code>bash &lt;(curl -s -L https://git.io/v2ray.sh)
-</code></pre>
-
 <pre><code>wget https://github.com/233boy/v2ray/archive/old.tar.gz -O v2ray-old.tar.gz;tar -zxvf v2ray-old.tar.gz;cd v2ray-old;chmod +x i*;./i* local</code></pre>
 
 <div class="post-ad">
