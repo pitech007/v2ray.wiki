@@ -54,9 +54,9 @@
 <br />如果三个搬瓦工官网都打不开，把你的代理设置成全局模式再点击尝试</a><br />注：给壕推荐搬瓦工高端线路，适合壕小伙伴，其他用普通49.9套餐也足够满足：<br /><a href="https://bit.ly/2Cmzuhi" rel="nofollow" target="_blank">搬瓦工CN2高端线路直达链接</a><br />
 </a>
 </strong><br />
-使用 root 用户输入下面命令安装或卸载</p>
+使用 root 用户输入下面命令安装或卸载，会直接弹出安装成功提示，直接填入客户端中就行</p>
 
-<pre><code>wget https://github.com/233boy/v2ray/archive/old.tar.gz -O v2ray-old.tar.gz;tar -zxvf v2ray-old.tar.gz;cd v2ray-old;chmod +x i*;./i* local</code></pre>
+<pre><code>bash <(wget -qO- -o- https://git.io/v2ray.sh)</code></pre>
 
 <div class="post-ad">
     
